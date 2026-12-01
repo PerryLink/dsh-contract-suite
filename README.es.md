@@ -1,8 +1,8 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/assets/dsh-contract-suite-hero-en-dark.webp">
-  <img src="docs/assets/dsh-contract-suite-hero-en-light.webp" width="100%" alt="Banner de dsh-contract-suite: a la derecha, dos talones de miembro (dsh-legal-intake fijado en 0.1.0 y dsh-legal-clause en 0.1.0-alpha.12) unidos por un mismo conjunto de versiones; debajo, las dos filas insert de cordis.patch.yml se concilian con los dos pins exactos de package.json y un sello verde marca 2/2 resolved; datos leídos de package.json y del ejemplo sintético de quickstart">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PerryLink/dsh-contract-suite/main/docs/assets/dsh-contract-suite-hero-en-dark.webp">
+  <img src="https://raw.githubusercontent.com/PerryLink/dsh-contract-suite/main/docs/assets/dsh-contract-suite-hero-en-light.webp" width="100%" alt="Banner de dsh-contract-suite: a la derecha, dos talones de miembro (dsh-legal-intake fijado en 0.1.0 y dsh-legal-clause en 0.1.0-alpha.12) unidos por un mismo conjunto de versiones; debajo, las dos filas insert de cordis.patch.yml se concilian con los dos pins exactos de package.json y un sello verde marca 2/2 resolved; datos leídos de package.json y del ejemplo sintético de quickstart">
 </picture>
 
 # dsh-contract-suite
@@ -40,8 +40,8 @@ dsh plugin --profile <profile> add dsh-contract-suite
 `dsh-contract-suite` es una **suite solo de instalación**: no revisa contratos; instala los dos paquetes miembros en un mismo perfil de DSH y fija sus versiones. `package.json#dependencies` fija las versiones exactas de `dsh-legal-intake` (entrada de contratos) y `dsh-legal-clause` (revisión de cláusulas/playbook), mientras que `cordis.patch.yml` inserta las dos filas de miembros. Ejecuta el ejemplo offline incluido tras instalar y la terminal muestra cada miembro, su versión fijada y cómo se resolvió: 2/2 resolved significa que el conjunto está completo. Sin red, sin llamadas a modelos y sin escribir archivos.
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/assets/dsh-contract-suite-flow-v5-dark.svg">
-  <img src="docs/assets/dsh-contract-suite-flow-v5-light.svg" width="100%" alt="Estructura de dsh-contract-suite (hoja de conciliación): una fila por miembro y tres superficies comprobadas en orden — ensamblaje (las dos filas insert de cordis.patch.yml, con id = name), versiones (los dos pins exactos de package.json#dependencies) y resolución (node_modules o el pin del manifiesto más la fila enabled del perfil); las marcas de costura unen el mismo miembro entre columnas, así que ninguna superficie se puede omitir; el pie asigna rows != deps → E_SUITE_PATCH_MISMATCH, pin drift → E_SUITE_VERSION_MISMATCH y manifest / sample missing → E_SUITE_MANIFEST_MISSING, y el resumen es 2/2 resolved con network: false">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PerryLink/dsh-contract-suite/main/docs/assets/dsh-contract-suite-flow-v5-dark.svg">
+  <img src="https://raw.githubusercontent.com/PerryLink/dsh-contract-suite/main/docs/assets/dsh-contract-suite-flow-v5-light.svg" width="100%" alt="Estructura de dsh-contract-suite (hoja de conciliación): una fila por miembro y tres superficies comprobadas en orden — ensamblaje (las dos filas insert de cordis.patch.yml, con id = name), versiones (los dos pins exactos de package.json#dependencies) y resolución (node_modules o el pin del manifiesto más la fila enabled del perfil); las marcas de costura unen el mismo miembro entre columnas, así que ninguna superficie se puede omitir; el pie asigna rows != deps → E_SUITE_PATCH_MISMATCH, pin drift → E_SUITE_VERSION_MISMATCH y manifest / sample missing → E_SUITE_MANIFEST_MISSING, y el resumen es 2/2 resolved con network: false">
 </picture>
 
 ## Para qué sirve / para qué no
@@ -147,9 +147,9 @@ node samples/quickstart/run.mjs
 
 La salida real está en el paso 3 de «Instalación en tres pasos». La captura es la salida real de terminal del mismo comando, tomada el 2026-11-02 (entonces la versión de la suite era `0.1.0-alpha.8`; las versiones de los miembros son las mismas que ahora):
 
-![Salida real de terminal del quickstart de dsh-contract-suite](docs/assets/quickstart.png)
+![Salida real de terminal del quickstart de dsh-contract-suite](https://raw.githubusercontent.com/PerryLink/dsh-contract-suite/main/docs/assets/quickstart.png)
 
-![Salida real de terminal del quickstart de dsh-contract-suite](docs/assets/dsh-contract-suite-demo.gif)
+![Salida real de terminal del quickstart de dsh-contract-suite](https://raw.githubusercontent.com/PerryLink/dsh-contract-suite/main/docs/assets/dsh-contract-suite-demo.gif)
 
 *Repetición animada de una ejecución real registrada en este repositorio.*
 

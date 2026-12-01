@@ -1,8 +1,8 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/assets/dsh-contract-suite-hero-en-dark.webp">
-  <img src="docs/assets/dsh-contract-suite-hero-en-light.webp" width="100%" alt="dsh-contract-suite बैनर: दाईं ओर दो सदस्य स्टब (dsh-legal-intake 0.1.0 पर पिन, dsh-legal-clause 0.1.0-alpha.12 पर पिन) एक ही संस्करण-सेट में जुड़े हैं; नीचे cordis.patch.yml की दो insert पंक्तियाँ package.json के दो सटीक pins से मिलाई गई हैं और हरी मुहर 2/2 resolved दिखाती है; डेटा package.json और quickstart के सिंथेटिक नमूने से">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PerryLink/dsh-contract-suite/main/docs/assets/dsh-contract-suite-hero-en-dark.webp">
+  <img src="https://raw.githubusercontent.com/PerryLink/dsh-contract-suite/main/docs/assets/dsh-contract-suite-hero-en-light.webp" width="100%" alt="dsh-contract-suite बैनर: दाईं ओर दो सदस्य स्टब (dsh-legal-intake 0.1.0 पर पिन, dsh-legal-clause 0.1.0-alpha.12 पर पिन) एक ही संस्करण-सेट में जुड़े हैं; नीचे cordis.patch.yml की दो insert पंक्तियाँ package.json के दो सटीक pins से मिलाई गई हैं और हरी मुहर 2/2 resolved दिखाती है; डेटा package.json और quickstart के सिंथेटिक नमूने से">
 </picture>
 
 # dsh-contract-suite
@@ -40,8 +40,8 @@ dsh plugin --profile <profile> add dsh-contract-suite
 `dsh-contract-suite` एक **सिर्फ़ इंस्टॉल करने वाली सूट** है: यह कॉन्ट्रैक्ट की समीक्षा नहीं करती, बल्कि दोनों सदस्य पैकेजों को एक ही DSH प्रोफ़ाइल में इंस्टॉल करती है और उनके संस्करण पिन करती है। `package.json#dependencies` में `dsh-legal-intake` (कॉन्ट्रैक्ट इनटेक) और `dsh-legal-clause` (क्लॉज़/playbook समीक्षा) के सटीक संस्करण तय हैं, जबकि `cordis.patch.yml` दोनों सदस्य पंक्तियाँ जोड़ता है। इंस्टॉल के बाद बंडल किया गया ऑफ़लाइन नमूना चलाएँ — टर्मिनल हर सदस्य, उसका पिन किया संस्करण और रिज़ॉल्व होने का स्रोत दिखाता है; 2/2 resolved का मतलब है कि सेट पूरा है। कोई नेटवर्क नहीं, कोई मॉडल कॉल नहीं, कोई फ़ाइल नहीं लिखी जाती।
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/assets/dsh-contract-suite-flow-v5-dark.svg">
-  <img src="docs/assets/dsh-contract-suite-flow-v5-light.svg" width="100%" alt="dsh-contract-suite संरचना (मिलान पत्रक): हर सदस्य के लिए एक पंक्ति और क्रम से जाँची गई तीन सतहें — असेंबली (cordis.patch.yml की दो insert पंक्तियाँ, जहाँ id = name), संस्करण (package.json#dependencies के दो सटीक pins) और रिज़ॉल्यूशन (node_modules या manifest pin के साथ प्रोफ़ाइल की enabled पंक्ति); सिलाई के निशान एक ही सदस्य को स्तंभों में जोड़ते हैं, इसलिए कोई सतह छोड़ी नहीं जा सकती; नीचे rows != deps → E_SUITE_PATCH_MISMATCH, pin drift → E_SUITE_VERSION_MISMATCH और manifest / sample missing → E_SUITE_MANIFEST_MISSING दर्ज हैं, और सार 2/2 resolved है (network: false)">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PerryLink/dsh-contract-suite/main/docs/assets/dsh-contract-suite-flow-v5-dark.svg">
+  <img src="https://raw.githubusercontent.com/PerryLink/dsh-contract-suite/main/docs/assets/dsh-contract-suite-flow-v5-light.svg" width="100%" alt="dsh-contract-suite संरचना (मिलान पत्रक): हर सदस्य के लिए एक पंक्ति और क्रम से जाँची गई तीन सतहें — असेंबली (cordis.patch.yml की दो insert पंक्तियाँ, जहाँ id = name), संस्करण (package.json#dependencies के दो सटीक pins) और रिज़ॉल्यूशन (node_modules या manifest pin के साथ प्रोफ़ाइल की enabled पंक्ति); सिलाई के निशान एक ही सदस्य को स्तंभों में जोड़ते हैं, इसलिए कोई सतह छोड़ी नहीं जा सकती; नीचे rows != deps → E_SUITE_PATCH_MISMATCH, pin drift → E_SUITE_VERSION_MISMATCH और manifest / sample missing → E_SUITE_MANIFEST_MISSING दर्ज हैं, और सार 2/2 resolved है (network: false)">
 </picture>
 
 ## किसके लिए है / किसके लिए नहीं
@@ -147,9 +147,9 @@ node samples/quickstart/run.mjs
 
 वास्तविक आउटपुट «तीन चरणों में शुरुआत» के चरण 3 में है। स्क्रीनशॉट उसी कमांड का असली टर्मिनल आउटपुट है, 2026-11-02 को लिया गया (तब सूट संस्करण `0.1.0-alpha.8` था; सदस्य संस्करण अब जैसे हैं वैसे ही थे):
 
-![dsh-contract-suite quickstart का असली टर्मिनल आउटपुट](docs/assets/quickstart.png)
+![dsh-contract-suite quickstart का असली टर्मिनल आउटपुट](https://raw.githubusercontent.com/PerryLink/dsh-contract-suite/main/docs/assets/quickstart.png)
 
-![dsh-contract-suite quickstart का असली टर्मिनल आउटपुट](docs/assets/dsh-contract-suite-demo.gif)
+![dsh-contract-suite quickstart का असली टर्मिनल आउटपुट](https://raw.githubusercontent.com/PerryLink/dsh-contract-suite/main/docs/assets/dsh-contract-suite-demo.gif)
 
 *इस रिपॉज़िटरी में दर्ज असली रन का एनिमेटेड रीप्ले।*
 

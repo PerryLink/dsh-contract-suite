@@ -1,8 +1,8 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/assets/dsh-contract-suite-hero-en-dark.webp">
-  <img src="docs/assets/dsh-contract-suite-hero-en-light.webp" width="100%" alt="dsh-contract-suite banner: two member stubs on the right (dsh-legal-intake pinned at 0.1.0, dsh-legal-clause pinned at 0.1.0-alpha.12) clasped into one version set; below, the two insert rows in cordis.patch.yml are reconciled against the two exact pins in package.json, and a green seal reads 2/2 resolved; data read from package.json and the synthetic quickstart sample">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PerryLink/dsh-contract-suite/main/docs/assets/dsh-contract-suite-hero-en-dark.webp">
+  <img src="https://raw.githubusercontent.com/PerryLink/dsh-contract-suite/main/docs/assets/dsh-contract-suite-hero-en-light.webp" width="100%" alt="dsh-contract-suite banner: two member stubs on the right (dsh-legal-intake pinned at 0.1.0, dsh-legal-clause pinned at 0.1.0-alpha.12) clasped into one version set; below, the two insert rows in cordis.patch.yml are reconciled against the two exact pins in package.json, and a green seal reads 2/2 resolved; data read from package.json and the synthetic quickstart sample">
 </picture>
 
 # dsh-contract-suite
@@ -42,8 +42,8 @@ dsh plugin --profile <profile> add dsh-contract-suite
 `dsh-contract-suite` is an **install-only suite**: it does not review contracts; it installs both member packages into one DSH profile and pins their versions. `package.json#dependencies` fixes the exact versions of `dsh-legal-intake` (contract intake) and `dsh-legal-clause` (clause/playbook review), while `cordis.patch.yml` inserts the two member rows. Run the bundled offline sample after install and the terminal prints each member, its pinned version and how it resolved — 2/2 resolved means the set is complete. No network, no model call, no files written.
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/assets/dsh-contract-suite-flow-v5-dark.svg">
-  <img src="docs/assets/dsh-contract-suite-flow-v5-light.svg" width="100%" alt="dsh-contract-suite structure (reconciliation sheet): one row per member, three surfaces checked in order — assembly (the two insert rows in cordis.patch.yml, where id must equal name), versions (the two exact pins in package.json#dependencies), and resolved (node_modules or the manifest pin plus the profile row's enabled state); stitch marks bind the same member across columns, so no surface can be skipped; the footer maps rows != deps → E_SUITE_PATCH_MISMATCH, pin drift → E_SUITE_VERSION_MISMATCH and manifest / sample missing → E_SUITE_MANIFEST_MISSING, and the summary is 2/2 resolved with network: false">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PerryLink/dsh-contract-suite/main/docs/assets/dsh-contract-suite-flow-v5-dark.svg">
+  <img src="https://raw.githubusercontent.com/PerryLink/dsh-contract-suite/main/docs/assets/dsh-contract-suite-flow-v5-light.svg" width="100%" alt="dsh-contract-suite structure (reconciliation sheet): one row per member, three surfaces checked in order — assembly (the two insert rows in cordis.patch.yml, where id must equal name), versions (the two exact pins in package.json#dependencies), and resolved (node_modules or the manifest pin plus the profile row's enabled state); stitch marks bind the same member across columns, so no surface can be skipped; the footer maps rows != deps → E_SUITE_PATCH_MISMATCH, pin drift → E_SUITE_VERSION_MISMATCH and manifest / sample missing → E_SUITE_MANIFEST_MISSING, and the summary is 2/2 resolved with network: false">
 </picture>
 
 ## Best for / not for
@@ -149,9 +149,9 @@ node samples/quickstart/run.mjs
 
 The real output is in step 3 of "Three-step setup". The screenshot is the real terminal output of the same command captured on 2026-11-02 (suite version was `0.1.0-alpha.8` then; member versions are the same as now):
 
-![dsh-contract-suite quickstart real terminal output](docs/assets/quickstart.png)
+![dsh-contract-suite quickstart real terminal output](https://raw.githubusercontent.com/PerryLink/dsh-contract-suite/main/docs/assets/quickstart.png)
 
-![dsh-contract-suite quickstart real terminal output](docs/assets/dsh-contract-suite-demo.gif)
+![dsh-contract-suite quickstart real terminal output](https://raw.githubusercontent.com/PerryLink/dsh-contract-suite/main/docs/assets/dsh-contract-suite-demo.gif)
 
 *Animated replay of a real run recorded in this repository.*
 

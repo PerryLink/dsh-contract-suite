@@ -1,8 +1,8 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/assets/dsh-contract-suite-hero-zh-dark.webp">
-  <img src="docs/assets/dsh-contract-suite-hero-zh-light.webp" width="100%" alt="dsh-contract-suite 横幅：右侧是两张成员存根（dsh-legal-intake 固定 0.1.0、dsh-legal-clause 固定 0.1.0-alpha.12），用同一组版本锁扣在一起；下方 cordis.patch.yml 的两行 insert 与 package.json 的两个精确 pin 逐项对账，绿色印章显示 2/2 resolved；数据取自 package.json 与 quickstart 合成样例">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PerryLink/dsh-contract-suite/main/docs/assets/dsh-contract-suite-hero-zh-dark.webp">
+  <img src="https://raw.githubusercontent.com/PerryLink/dsh-contract-suite/main/docs/assets/dsh-contract-suite-hero-zh-light.webp" width="100%" alt="dsh-contract-suite 横幅：右侧是两张成员存根（dsh-legal-intake 固定 0.1.0、dsh-legal-clause 固定 0.1.0-alpha.12），用同一组版本锁扣在一起；下方 cordis.patch.yml 的两行 insert 与 package.json 的两个精确 pin 逐项对账，绿色印章显示 2/2 resolved；数据取自 package.json 与 quickstart 合成样例">
 </picture>
 
 # dsh-contract-suite
@@ -40,8 +40,8 @@ dsh plugin --profile <profile> add dsh-contract-suite
 `dsh-contract-suite` 是一个 **install-only 套件**：它不审合同，只负责把两个成员包一次性装进同一个 DSH profile，并把版本钉死。`package.json#dependencies` 固定 `dsh-legal-intake`（合同需求收件）与 `dsh-legal-clause`（条款/playbook 审查）的精确版本，`cordis.patch.yml` 固定插入两行成员。安装后跑自带离线样例，终端逐行给出成员、固定版本与解析结果——2/2 resolved 才算装全。全程不联网、不调用模型、不写文件。
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/assets/dsh-contract-suite-flow-v5-dark.svg">
-  <img src="docs/assets/dsh-contract-suite-flow-v5-light.svg" width="100%" alt="dsh-contract-suite 结构图（对账表）：两个成员各一行，按检查顺序对照三个面——装配面 cordis.patch.yml 的两行 insert（id 与 name 同名）、版本面 package.json#dependencies 的两个精确 pin、解析面 node_modules 或 manifest pin 加 profile 行的 enabled 状态；缝线把同一成员串过各列，任一面不一致都不算装全；底部注明 rows != deps → E_SUITE_PATCH_MISMATCH、pin drift → E_SUITE_VERSION_MISMATCH、manifest / sample missing → E_SUITE_MANIFEST_MISSING，汇总为 2/2 resolved、network: false">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PerryLink/dsh-contract-suite/main/docs/assets/dsh-contract-suite-flow-v5-dark.svg">
+  <img src="https://raw.githubusercontent.com/PerryLink/dsh-contract-suite/main/docs/assets/dsh-contract-suite-flow-v5-light.svg" width="100%" alt="dsh-contract-suite 结构图（对账表）：两个成员各一行，按检查顺序对照三个面——装配面 cordis.patch.yml 的两行 insert（id 与 name 同名）、版本面 package.json#dependencies 的两个精确 pin、解析面 node_modules 或 manifest pin 加 profile 行的 enabled 状态；缝线把同一成员串过各列，任一面不一致都不算装全；底部注明 rows != deps → E_SUITE_PATCH_MISMATCH、pin drift → E_SUITE_VERSION_MISMATCH、manifest / sample missing → E_SUITE_MANIFEST_MISSING，汇总为 2/2 resolved、network: false">
 </picture>
 
 ## 适合与不适合
@@ -147,9 +147,9 @@ node samples/quickstart/run.mjs
 
 真实输出见上方「三步上手」第 3 步。截图是 2026-11-02 捕获的同一条命令的真实终端输出（当时 suite 版本为 `0.1.0-alpha.8`，成员版本与现在一致）：
 
-![dsh-contract-suite quickstart 真实运行输出](docs/assets/quickstart.png)
+![dsh-contract-suite quickstart 真实运行输出](https://raw.githubusercontent.com/PerryLink/dsh-contract-suite/main/docs/assets/quickstart.png)
 
-![dsh-contract-suite quickstart 真实运行输出](docs/assets/dsh-contract-suite-demo.gif)
+![dsh-contract-suite quickstart 真实运行输出](https://raw.githubusercontent.com/PerryLink/dsh-contract-suite/main/docs/assets/dsh-contract-suite-demo.gif)
 
 *本仓库一次真实运行的动图回放。*
 
