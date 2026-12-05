@@ -11,7 +11,7 @@
 
 面向 DeepSeek Harness 的纯安装型套件：把合同需求收件（`dsh-legal-intake`）与条款/playbook 审查（`dsh-legal-clause`）钉在同一组精确版本上一起装；套件本身没有工具面，不读合同、不联网、不调用模型。
 
-最近一次核验：DeepSeek Harness `dsh-v0.2.3-alpha.1`（2026-11-22）。
+最近一次核验：DeepSeek Harness `dsh-v0.2.3-alpha.4`（2026-12-05）。
 
 [安装](#三步上手) · [配置](#配置) · [FAQ](#faq) · [简体中文](README.md) · [English](README.en.md) · [Español](README.es.md) · [Português](README.pt.md) · [हिन्दी](README.hi.md)
 
@@ -131,7 +131,7 @@ dsh plugin --profile <profile> add dsh-contract-suite
 | `dsh-legal-intake` | `0.1.0` |
 | `dsh-legal-clause` | `0.1.0-alpha.12` |
 
-套件当前版本：`0.1.1`（与 `package.json` 一致）。
+套件当前版本：`0.1.2`（与 `package.json` 一致）。
 
 ## 示例
 
