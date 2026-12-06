@@ -78,8 +78,8 @@
     "access": "public"
   },
   "dependencies": {
-    "dsh-legal-intake": "0.1.0-alpha.10",
-    "dsh-legal-clause": "0.1.0-alpha.12"
+    "dsh-legal-intake": "^0.2.2",
+    "dsh-legal-clause": "^0.2.3"
   },
   "icon": "icon.svg",
   "author": {

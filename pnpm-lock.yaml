@@ -9,11 +9,11 @@ importers:
   .:
     dependencies:
       dsh-legal-clause:
-        specifier: 0.1.0-alpha.12
-        version: 0.1.0-alpha.12(@deepseek-ai/cordis@4.1.0)
+        specifier: ^0.2.3
+        version: 0.2.3(@deepseek-ai/cordis@4.1.0)
       dsh-legal-intake:
-        specifier: 0.1.0-alpha.10
-        version: 0.1.0-alpha.10(@deepseek-ai/cordis@4.1.0)
+        specifier: ^0.2.2
+        version: 0.2.2(@deepseek-ai/cordis@4.1.0)
 
 packages:
 
@@ -52,26 +52,26 @@ packages:
     engines: {node: '>=0.8'}
     hasBin: true
 
-  dsh-legal-clause@0.1.0-alpha.12:
-    resolution: {integrity: sha512-lgAxugpuDZsFTxnRtdC2i1h2xjOaSkImrjkwA+UssWM4bdr36EdNqMLFCteVUPDf3qlv9Jp2jxbK+zdDxIOvvw==}
-    engines: {dsh: '>=0.2.1-rc.3 <0.4.0', node: '>=24.9.0 <25'}
+  dsh-legal-clause@0.2.3:
+    resolution: {integrity: sha512-DweEyymsgBeZjJ1t5xc+0WFZbeet6SxVEYkcxKdTnlzskRo5SZ0sC+giScJvvO4tXH/avg19bbXtB14Wrh57EQ==}
+    engines: {dsh: '>=0.2.1-rc.3 <0.4.0 || >=0.2.3-0 <0.3.0-0', node: '>=24.9.0 <25'}
     peerDependencies:
       '@deepseek-ai/cordis': '>=4.0.5 <5.0.0'
-      '@deepseek-ai/dsh-storage-domain': '>=0.2.1-rc.3 <0.4.0'
-      '@deepseek-ai/dsh-tools': '>=0.2.1-rc.3 <0.4.0'
+      '@deepseek-ai/dsh-storage-domain': '>=0.2.1-rc.3 <0.4.0 || >=0.2.3-0 <0.3.0-0'
+      '@deepseek-ai/dsh-tools': '>=0.2.1-rc.3 <0.4.0 || >=0.2.3-0 <0.3.0-0'
     peerDependenciesMeta:
       '@deepseek-ai/dsh-storage-domain':
         optional: true
       '@deepseek-ai/dsh-tools':
         optional: true
 
-  dsh-legal-intake@0.1.0-alpha.10:
-    resolution: {integrity: sha512-wnZnDOA8v+SFzMbbchCXozN2BUlJInwB6M6QUCTOfoRA/6Hv8ZHI51WiMhaMw/cJZ4pULOgFdvfwGduLJ/Omlg==}
-    engines: {dsh: '>=0.2.1-rc.3 <0.4.0', node: '>=24.9.0 <25'}
+  dsh-legal-intake@0.2.2:
+    resolution: {integrity: sha512-4IWIa6ngQC+/4jzBITLu1eH+XfLrT2ruiKoW0IBwaZJKg6wswQ2ZzlsCEh2V3RWQBvOXIocuGvZWU1XoGmiqnw==}
+    engines: {dsh: '>=0.2.1-rc.3 <0.4.0 || >=0.2.3-0 <0.3.0-0', node: '>=24.9.0 <25'}
     peerDependencies:
       '@deepseek-ai/cordis': '>=4.0.5 <5.0.0'
-      '@deepseek-ai/dsh-storage-domain': '>=0.2.1-rc.3 <0.4.0'
-      '@deepseek-ai/dsh-tools': '>=0.2.1-rc.3 <0.4.0'
+      '@deepseek-ai/dsh-storage-domain': '>=0.2.1-rc.3 <0.4.0 || >=0.2.3-0 <0.3.0-0'
+      '@deepseek-ai/dsh-tools': '>=0.2.1-rc.3 <0.4.0 || >=0.2.3-0 <0.3.0-0'
     peerDependenciesMeta:
       '@deepseek-ai/dsh-storage-domain':
         optional: true
@@ -127,13 +127,13 @@ snapshots:
 
   crc-32@1.2.2: {}
 
-  dsh-legal-clause@0.1.0-alpha.12(@deepseek-ai/cordis@4.1.0):
+  dsh-legal-clause@0.2.3(@deepseek-ai/cordis@4.1.0):
     dependencies:
       '@deepseek-ai/cordis': 4.1.0
       fflate: 0.8.3
       zod: 4.4.3
 
-  dsh-legal-intake@0.1.0-alpha.10(@deepseek-ai/cordis@4.1.0):
+  dsh-legal-intake@0.2.2(@deepseek-ai/cordis@4.1.0):
     dependencies:
       '@deepseek-ai/cordis': 4.1.0
       fflate: 0.8.3
