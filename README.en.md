@@ -7,13 +7,13 @@
 
 # dsh-contract-suite
 
-Current version `0.1.3`.
+Current version `0.1.4`.
 
 **Install both contract-legal packages in one command — then verify every member version resolves.**
 
 An install-only suite for DeepSeek Harness: it pins `dsh-legal-intake` (contract intake) and `dsh-legal-clause` (clause/playbook review) to one exact version set and installs them together. The suite has no tool surface of its own — it reads no contracts, makes no network calls, and invokes no model.
 
-Last verified on DeepSeek Harness `dsh-v0.3.0-alpha.1` (2026-12-12).
+Last verified on DeepSeek Harness `dsh-v0.3.0-rc.1` (2026-12-12).
 
 [Install](#three-step-setup) · [Configuration](#configuration) · [FAQ](#faq) · [简体中文](README.md) · [English](README.en.md) · [Español](README.es.md) · [Português](README.pt.md) · [हिन्दी](README.hi.md)
 
@@ -105,7 +105,7 @@ dsh plugin --profile <profile> add dsh-contract-suite
 
    ```text
    dsh-contract-suite quickstart (offline)
-   suite:    dsh-contract-suite 0.1.3
+   suite:    dsh-contract-suite 0.1.4
    profile:  contract-demo (synthetic, 2/2 rows enabled)
    members:  2/2 resolved
      dsh-legal-intake     0.2.2   [manifest pin]    profile=enabled
@@ -133,7 +133,7 @@ The suite only installs these members; it has no tool surface of its own. Versio
 | `dsh-legal-intake` | `0.2.2` |
 | `dsh-legal-clause` | `0.2.3` |
 
-Current suite version: `0.1.3` (matches `package.json`).
+Current suite version: `0.1.4` (matches `package.json`).
 
 ## Example
 

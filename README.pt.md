@@ -11,7 +11,7 @@
 
 Suíte somente de instalação para o DeepSeek Harness: fixa `dsh-legal-intake` (entrada de contratos) e `dsh-legal-clause` (revisão de cláusulas/playbook) em um único conjunto de versões exatas e os instala juntos. A suíte não tem superfície de ferramentas própria: não lê contratos, não faz chamadas de rede nem invoca modelos.
 
-Última verificação: DeepSeek Harness `dsh-v0.3.0-alpha.1` (2026-12-12).
+Última verificação: DeepSeek Harness `dsh-v0.3.0-rc.1` (2026-12-12).
 
 [Instalação](#instalação-em-três-passos) · [Configuração](#configuração) · [FAQ](#faq) · [简体中文](README.md) · [English](README.en.md) · [Español](README.es.md) · [Português](README.pt.md) · [हिन्दी](README.hi.md)
 
@@ -103,7 +103,7 @@ dsh plugin --profile <profile> add dsh-contract-suite
 
    ```text
    dsh-contract-suite quickstart (offline)
-   suite:    dsh-contract-suite 0.1.3
+   suite:    dsh-contract-suite 0.1.4
    profile:  contract-demo (synthetic, 2/2 rows enabled)
    members:  2/2 resolved
      dsh-legal-intake     0.2.2   [manifest pin]    profile=enabled
@@ -131,7 +131,7 @@ A suíte só instala estes membros e não tem superfície de ferramentas própri
 | `dsh-legal-intake` | `0.2.2` |
 | `dsh-legal-clause` | `0.2.3` |
 
-Versão atual da suíte: `0.1.3` (igual a `package.json`).
+Versão atual da suíte: `0.1.4` (igual a `package.json`).
 
 ## Exemplo
 
