@@ -2,6 +2,11 @@
 
 ## [Unreleased]
 
+## [0.1.3] - 2026-12-12
+
+- Compatibility: verify against DeepSeek Harness 0.3.0-alpha.1 and refresh the five-language README verification stamps; declared ranges are aligned to 0.3.0-alpha.1 (engines.dsh/peers only gain >=0.3.0-0 <0.4.0-0 where the previous range did not already admit it).
+- Install contract: restore the exact member pins (`dsh-legal-intake` 0.2.2, `dsh-legal-clause` 0.2.3) in `package.json`, refresh the quickstart synthetic profile and regenerate the golden result, and sync the pinned-member tables in the five READMEs and `SUITE.md`.
+
 ## [0.1.2] - 2026-12-05
 
 - Compatibility: declare DeepSeek Harness 0.2.3-alpha.4 support (>=0.2.3-0 <0.3.0-0 in engines.dsh and every @deepseek-ai/dsh-* peer range) and refresh README verification stamps.

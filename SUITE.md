@@ -6,8 +6,8 @@
 
 | Member | Pinned version |
 |---|---:|
-| `dsh-legal-intake` | `0.1.0-alpha.10` |
-| `dsh-legal-clause` | `0.1.0-alpha.12` |
+| `dsh-legal-intake` | `0.2.2` |
+| `dsh-legal-clause` | `0.2.3` |
 
 ## Install
 

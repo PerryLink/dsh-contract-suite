@@ -9,10 +9,10 @@ importers:
   .:
     dependencies:
       dsh-legal-clause:
-        specifier: ^0.2.3
+        specifier: 0.2.3
         version: 0.2.3(@deepseek-ai/cordis@4.1.0)
       dsh-legal-intake:
-        specifier: ^0.2.2
+        specifier: 0.2.2
         version: 0.2.2(@deepseek-ai/cordis@4.1.0)
 
 packages:

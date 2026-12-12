@@ -2,7 +2,7 @@
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PerryLink/dsh-contract-suite/main/docs/assets/dsh-contract-suite-hero-en-dark.webp">
-  <img src="https://raw.githubusercontent.com/PerryLink/dsh-contract-suite/main/docs/assets/dsh-contract-suite-hero-en-light.webp" width="100%" alt="Banner de dsh-contract-suite: a la derecha, dos talones de miembro (dsh-legal-intake fijado en 0.1.0 y dsh-legal-clause en 0.1.0-alpha.12) unidos por un mismo conjunto de versiones; debajo, las dos filas insert de cordis.patch.yml se concilian con los dos pins exactos de package.json y un sello verde marca 2/2 resolved; datos leídos de package.json y del ejemplo sintético de quickstart">
+  <img src="https://raw.githubusercontent.com/PerryLink/dsh-contract-suite/main/docs/assets/dsh-contract-suite-hero-en-light.webp" width="100%" alt="Banner de dsh-contract-suite: a la derecha, dos talones de miembro (dsh-legal-intake fijado en 0.2.2 y dsh-legal-clause en 0.2.3) unidos por un mismo conjunto de versiones; debajo, las dos filas insert de cordis.patch.yml se concilian con los dos pins exactos de package.json y un sello verde marca 2/2 resolved; datos leídos de package.json y del ejemplo sintético de quickstart">
 </picture>
 
 # dsh-contract-suite
@@ -11,7 +11,7 @@
 
 Suite solo de instalación para DeepSeek Harness: fija `dsh-legal-intake` (entrada de contratos) y `dsh-legal-clause` (revisión de cláusulas/playbook) en un único conjunto de versiones exactas y los instala juntos. La suite no tiene superficie de herramientas propia: no lee contratos, no hace llamadas de red ni invoca modelos.
 
-Última verificación: DeepSeek Harness `dsh-v0.2.3-alpha.4` (2026-12-05).
+Última verificación: DeepSeek Harness `dsh-v0.3.0-alpha.1` (2026-12-12).
 
 [Instalación](#instalación-en-tres-pasos) · [Configuración](#configuración) · [FAQ](#faq) · [简体中文](README.md) · [English](README.en.md) · [Español](README.es.md) · [Português](README.pt.md) · [हिन्दी](README.hi.md)
 
@@ -103,11 +103,11 @@ dsh plugin --profile <profile> add dsh-contract-suite
 
    ```text
    dsh-contract-suite quickstart (offline)
-   suite:    dsh-contract-suite 0.1.0
+   suite:    dsh-contract-suite 0.1.3
    profile:  contract-demo (synthetic, 2/2 rows enabled)
    members:  2/2 resolved
-     dsh-legal-intake     0.1.0   [manifest pin]    profile=enabled
-     dsh-legal-clause     0.1.0-alpha.12   [manifest pin]    profile=enabled
+     dsh-legal-intake     0.2.2   [manifest pin]    profile=enabled
+     dsh-legal-clause     0.2.3   [manifest pin]    profile=enabled
    network:  false (no fetch, no registry call)
    ```
 
@@ -128,10 +128,10 @@ La suite solo instala estos miembros y no tiene superficie de herramientas propi
 
 | Miembro | Versión fijada |
 |---|---:|
-| `dsh-legal-intake` | `0.1.0` |
-| `dsh-legal-clause` | `0.1.0-alpha.12` |
+| `dsh-legal-intake` | `0.2.2` |
+| `dsh-legal-clause` | `0.2.3` |
 
-Versión actual de la suite: `0.1.0` (coincide con `package.json`).
+Versión actual de la suite: `0.1.3` (coincide con `package.json`).
 
 ## Ejemplo
 
@@ -162,7 +162,7 @@ La suite es un bundle solo de instalación: **sin esquema Config y sin claves en
 | Ajustable | Dónde | Valor actual | Notas |
 |---|---|---|---|
 | Conjunto de miembros | `cordis.patch.yml` | `dsh-legal-intake`, `dsh-legal-clause` | Una fila `id` + `name` por miembro; debe coincidir exactamente con `dependencies` |
-| Versiones de miembros | `package.json#dependencies` | `0.1.0`, `0.1.0-alpha.12` | Versiones exactas; actualizar un miembro provoca `E_SUITE_VERSION_MISMATCH` |
+| Versiones de miembros | `package.json#dependencies` | `0.2.2`, `0.2.3` | Versiones exactas; actualizar un miembro provoca `E_SUITE_VERSION_MISMATCH` |
 | Destino de instalación | `dsh plugin --profile <profile>` | a tu elección | La suite solo se instala en el perfil indicado |
 | Metadatos de demo | `package.json#dsh.demo` | `sample` / `prompt` / `expect` / `screenshot` | Declara el ejemplo offline, el prompt y las rutas de evidencia |
 
@@ -252,7 +252,7 @@ La instalación no lee documentos de negocio; el ejemplo incluido solo lee tres 
 - **Solo instalación.** La suite no tiene superficie de herramientas propia; no revisa contratos ni ofrece OCR, CLM externo o e-sign. Esas capacidades (cuando existen) pertenecen a los miembros.
 - **Alpha / partial / not counted.** Sin declaración de GA ni de disponibilidad para producción; las filas públicas de aceptación con `counted=false` no cuentan como aceptación formal.
 - **Las versiones las decide la suite.** Con los miembros fijados, actualizar uno solo falla; cambiar la versión de un miembro exige una nueva versión de la suite.
-- **El archivo dorado del ejemplo va una versión por detrás.** `samples/quickstart/expected/result.json` aún registra `0.1.0-alpha.8`, mientras que el paquete actual es `0.1.0`; por eso `run.mjs --check` y los tests que dependen de él reportan una discrepancia con el dorado. Usa `run.mjs --json` como fuente de verdad y regenera el dorado para restaurar la comprobación. Esto no afecta a la instalación ni a la resolución de miembros.
+- **El archivo dorado del ejemplo coincide con la publicación actual.** `samples/quickstart/expected/result.json` se regenera desde el `package.json` actual y `run.mjs --json`; `run.mjs --check` y los tests que dependen de él pasan.
 - **Sin claves de configuración.** Los ajustes de cada miembro están en su README; la suite no añade interruptores.
 
 ## Interoperabilidad con otros plugins DSH

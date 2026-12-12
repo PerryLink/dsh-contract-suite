@@ -2,7 +2,7 @@
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PerryLink/dsh-contract-suite/main/docs/assets/dsh-contract-suite-hero-zh-dark.webp">
-  <img src="https://raw.githubusercontent.com/PerryLink/dsh-contract-suite/main/docs/assets/dsh-contract-suite-hero-zh-light.webp" width="100%" alt="dsh-contract-suite 横幅：右侧是两张成员存根（dsh-legal-intake 固定 0.1.0、dsh-legal-clause 固定 0.1.0-alpha.12），用同一组版本锁扣在一起；下方 cordis.patch.yml 的两行 insert 与 package.json 的两个精确 pin 逐项对账，绿色印章显示 2/2 resolved；数据取自 package.json 与 quickstart 合成样例">
+  <img src="https://raw.githubusercontent.com/PerryLink/dsh-contract-suite/main/docs/assets/dsh-contract-suite-hero-zh-light.webp" width="100%" alt="dsh-contract-suite 横幅：右侧是两张成员存根（dsh-legal-intake 固定 0.2.2、dsh-legal-clause 固定 0.2.3），用同一组版本锁扣在一起；下方 cordis.patch.yml 的两行 insert 与 package.json 的两个精确 pin 逐项对账，绿色印章显示 2/2 resolved；数据取自 package.json 与 quickstart 合成样例">
 </picture>
 
 # dsh-contract-suite
@@ -11,7 +11,7 @@
 
 面向 DeepSeek Harness 的纯安装型套件：把合同需求收件（`dsh-legal-intake`）与条款/playbook 审查（`dsh-legal-clause`）钉在同一组精确版本上一起装；套件本身没有工具面，不读合同、不联网、不调用模型。
 
-最近一次核验：DeepSeek Harness `dsh-v0.2.3-alpha.4`（2026-12-05）。
+最近一次核验：DeepSeek Harness `dsh-v0.3.0-alpha.1`（2026-12-12）。
 
 [安装](#三步上手) · [配置](#配置) · [FAQ](#faq) · [简体中文](README.md) · [English](README.en.md) · [Español](README.es.md) · [Português](README.pt.md) · [हिन्दी](README.hi.md)
 
@@ -103,11 +103,11 @@ dsh plugin --profile <profile> add dsh-contract-suite
 
    ```text
    dsh-contract-suite quickstart (offline)
-   suite:    dsh-contract-suite 0.1.0
+   suite:    dsh-contract-suite 0.1.3
    profile:  contract-demo (synthetic, 2/2 rows enabled)
    members:  2/2 resolved
-     dsh-legal-intake     0.1.0   [manifest pin]    profile=enabled
-     dsh-legal-clause     0.1.0-alpha.12   [manifest pin]    profile=enabled
+     dsh-legal-intake     0.2.2   [manifest pin]    profile=enabled
+     dsh-legal-clause     0.2.3   [manifest pin]    profile=enabled
    network:  false (no fetch, no registry call)
    ```
 
@@ -128,10 +128,10 @@ dsh plugin --profile <profile> add dsh-contract-suite
 
 | 成员 | 固定版本 |
 |---|---:|
-| `dsh-legal-intake` | `0.1.0` |
-| `dsh-legal-clause` | `0.1.0-alpha.12` |
+| `dsh-legal-intake` | `0.2.2` |
+| `dsh-legal-clause` | `0.2.3` |
 
-套件当前版本：`0.1.2`（与 `package.json` 一致）。
+套件当前版本：`0.1.3`（与 `package.json` 一致）。
 
 ## 示例
 
@@ -162,7 +162,7 @@ node samples/quickstart/run.mjs
 | 可调项 | 位置 | 当前值 | 说明 |
 |---|---|---|---|
 | 成员集合 | `cordis.patch.yml` | `dsh-legal-intake`、`dsh-legal-clause` | 每个成员一行 `id` + `name`；必须与 `dependencies` 完全一致 |
-| 成员版本 | `package.json#dependencies` | `0.1.0`、`0.1.0-alpha.12` | 精确版本；成员单独升级会触发 `E_SUITE_VERSION_MISMATCH` |
+| 成员版本 | `package.json#dependencies` | `0.2.2`、`0.2.3` | 精确版本；成员单独升级会触发 `E_SUITE_VERSION_MISMATCH` |
 | 安装目标 | `dsh plugin --profile <profile>` | 由你指定 | 套件只装进指定 profile |
 | 演示元数据 | `package.json#dsh.demo` | `sample` / `prompt` / `expect` / `screenshot` | 声明离线样例、提示语与证据路径 |
 
@@ -252,7 +252,7 @@ node samples/quickstart/run.mjs
 - **install-only。** 套件本身没有工具面，不能审合同，也不做 OCR、外部 CLM 或 e-sign 对接；这些能力（如果有）属于成员包。
 - **alpha / partial / not counted。** 不作 GA 或生产可用声明；公开验收行里 `counted=false` 的项不计入正式验收。
 - **版本由套件发布决定。** 成员版本钉死后，单独升级成员会失败；要换成员版本必须等新套件发布。
-- **样例金标停留在上一版。** 仓内 `samples/quickstart/expected/result.json` 记录的是 `0.1.0-alpha.8`，而当前发布物是 `0.1.0`；`run.mjs --check` 与依赖它的测试会报金标不一致。以 `run.mjs --json` 的实际输出为准，重新生成金标即可恢复。此问题不影响安装与成员解析。
+- **样例金标与当前发布同步。** `samples/quickstart/expected/result.json` 已按当前 `package.json` 与 `run.mjs --json` 重新生成；`run.mjs --check` 与依赖它的测试一致通过。
 - **无配置键。** 成员的可调项在各自 README；套件不提供额外开关。
 
 ## 与其他 DSH 插件的互操作性
