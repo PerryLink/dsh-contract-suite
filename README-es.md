@@ -131,7 +131,7 @@ La suite solo instala estos miembros y no tiene superficie de herramientas propi
 | `dsh-legal-intake` | `0.2.2` |
 | `dsh-legal-clause` | `0.2.3` |
 
-Versión actual de la suite: `0.1.8` (coincide con `package.json`).
+Versión actual de la suite: `0.1.9` (coincide con `package.json`).
 
 ## Ejemplo
 
@@ -157,7 +157,7 @@ Los metadatos de la captura (comando, hora, SHA-256 de la salida) están en `scr
 
 **Captura real de la interfaz web de DSH** (capturada el 2026-12-13 con `dsh web` tras instalar este paquete en un `DSH_HOME` aislado mediante `dsh plugin --profile web add`: la página de detalle del plugin en Plugins → Installed, con el nombre, la versión y el estado de los componentes `2 total · 2 running`):
 
-![captura real de la interfaz web de DSH para dsh-contract-suite: la página de detalle del plugin en Plugins → Installed, con el nombre Contract ops suite, la versión v0.1.8 y el estado de los componentes 2 total · 2 running](https://raw.githubusercontent.com/PerryLink/dsh-contract-suite/main/docs/assets/dsh-contract-suite-plugins-card-2026-12-13.png)
+![captura real de la interfaz web de DSH para dsh-contract-suite: la página de detalle del plugin en Plugins → Installed, con el nombre Contract ops suite, la versión v0.1.9 y el estado de los componentes 2 total · 2 running](https://raw.githubusercontent.com/PerryLink/dsh-contract-suite/main/docs/assets/dsh-contract-suite-plugins-card-2026-12-13.png)
 
 *Esta imagen es una captura real de la interfaz web de DSH, no un render; las imágenes anteriores siguen siendo mockups ilustrativos.*
 

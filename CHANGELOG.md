@@ -2,6 +2,12 @@
 
 ## [Unreleased]
 
+## [0.1.9] - 2026-12-14
+
+### Fixed
+
+- Regenerated the quickstart golden after the 0.1.8 version bump: `expected/result.json` still embedded `0.1.7`, so the documented quickstart command failed on a clean checkout (caught by the full-fleet README reproduction audit).
+
 ## [0.1.8] - 2026-12-13
 
 ### Changed

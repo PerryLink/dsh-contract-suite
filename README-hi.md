@@ -131,7 +131,7 @@ dsh plugin --profile <profile> add dsh-contract-suite
 | `dsh-legal-intake` | `0.2.2` |
 | `dsh-legal-clause` | `0.2.3` |
 
-सूट का वर्तमान संस्करण: `0.1.8` (`package.json` से मेल खाता है)।
+सूट का वर्तमान संस्करण: `0.1.9` (`package.json` से मेल खाता है)।
 
 ## उदाहरण
 
@@ -157,7 +157,7 @@ node samples/quickstart/run.mjs
 
 **DSH वेब UI का वास्तविक स्क्रीनशॉट** (2026-12-13 को अलग `DSH_HOME` में `dsh plugin --profile web add` से इस पैकेज को इंस्टॉल करके `dsh web` से कैप्चर किया गया: Plugins → Installed प्लगइन विवरण पृष्ठ, जिसमें नाम, संस्करण और कंपोनेंट स्थिति `2 total · 2 running` दिखती है):
 
-![dsh-contract-suite का वास्तविक DSH वेब UI स्क्रीनशॉट: Plugins → Installed प्लगइन विवरण पृष्ठ, जिसमें नाम Contract ops suite, संस्करण v0.1.8 और कंपोनेंट स्थिति 2 total · 2 running दिखती है](https://raw.githubusercontent.com/PerryLink/dsh-contract-suite/main/docs/assets/dsh-contract-suite-plugins-card-2026-12-13.png)
+![dsh-contract-suite का वास्तविक DSH वेब UI स्क्रीनशॉट: Plugins → Installed प्लगइन विवरण पृष्ठ, जिसमें नाम Contract ops suite, संस्करण v0.1.9 और कंपोनेंट स्थिति 2 total · 2 running दिखती है](https://raw.githubusercontent.com/PerryLink/dsh-contract-suite/main/docs/assets/dsh-contract-suite-plugins-card-2026-12-13.png)
 
 *यह छवि DSH वेब UI का वास्तविक स्क्रीनशॉट है, रेंडर नहीं; ऊपर की पुरानी छवियाँ इलस्ट्रेटिव मॉकअप ही हैं।*
 
