@@ -131,7 +131,7 @@ dsh plugin --profile <profile> add dsh-contract-suite
 | `dsh-legal-intake` | `0.2.2` |
 | `dsh-legal-clause` | `0.2.3` |
 
-套件当前版本：`0.1.6`（与 `package.json` 一致）。
+套件当前版本：`0.1.7`（与 `package.json` 一致）。
 
 ## 示例
 

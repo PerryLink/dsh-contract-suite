@@ -131,7 +131,7 @@ A suíte só instala estes membros e não tem superfície de ferramentas própri
 | `dsh-legal-intake` | `0.2.2` |
 | `dsh-legal-clause` | `0.2.3` |
 
-Versão atual da suíte: `0.1.6` (igual a `package.json`).
+Versão atual da suíte: `0.1.7` (igual a `package.json`).
 
 ## Exemplo
 

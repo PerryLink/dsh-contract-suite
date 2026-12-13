@@ -2,6 +2,12 @@
 
 ## [Unreleased]
 
+## [0.1.7] - 2026-12-13
+
+### Fixed
+
+- Regenerated `samples/quickstart/expected/result.json`: the golden still embedded the 0.1.4 suite version after the 0.1.6 bump, so the README quickstart `--check` and `test/suite.test.mjs` failed with only `suite.version` differing.
+
 ## [0.1.6] - 2026-12-13
 
 ### Changed
