@@ -7,7 +7,7 @@
 
 # dsh-contract-suite
 
-Current version `0.1.7`.
+Current version `0.1.8`.
 
 **Install both contract-legal packages in one command — then verify every member version resolves.**
 
@@ -133,7 +133,7 @@ The suite only installs these members; it has no tool surface of its own. Versio
 | `dsh-legal-intake` | `0.2.2` |
 | `dsh-legal-clause` | `0.2.3` |
 
-Current suite version: `0.1.7` (matches `package.json`).
+Current suite version: `0.1.8` (matches `package.json`).
 
 ## Example
 
@@ -156,6 +156,12 @@ The real output is in step 3 of "Three-step setup". The screenshot is the illust
 *Illustrative mockup: animated frames rendered from the real command output in this repository (not a screenshot).*
 
 Screenshot metadata (command, time, output SHA-256) is in `screenshots.json`.
+
+**Real DSH Web UI screenshot** (captured on 2026-12-13 with `dsh web` after installing this package into an isolated `DSH_HOME` via `dsh plugin --profile web add`: the Plugins → Installed plugin detail page, showing the name, version and component status `2 total · 2 running`):
+
+![dsh-contract-suite real DSH Web UI screenshot: the Plugins → Installed plugin detail page showing the name Contract ops suite, version v0.1.8 and component status 2 total · 2 running](https://raw.githubusercontent.com/PerryLink/dsh-contract-suite/main/docs/assets/dsh-contract-suite-plugins-card-2026-12-13.png)
+
+*This image is a real DSH Web UI screenshot, not a render; the older images above remain illustrative mockups.*
 
 ## Configuration
 

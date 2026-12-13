@@ -1,0 +1,49 @@
+{
+  "schema": "dsh-capture/v1",
+  "repository": "dsh-contract-suite",
+  "kind": "real-dsh-web-ui",
+  "real": true,
+  "captured_at": "2026-12-13T22:56:24+08:00",
+  "host": {
+    "dsh_version": "0.3.0-rc.1",
+    "dsh_build": "0.3.0-rc.1-bb6cdc3-dirty",
+    "browser": "Chromium (Playwright 1.61.1) headless, --no-sandbox",
+    "viewport": "1440x900",
+    "device_scale_factor": 1
+  },
+  "install": {
+    "command": "DSH_HOME=<isolated mktemp dir> dsh plugin --profile web add /mnt/d/Projects/dsh/plugins/dsh-contract-suite",
+    "flavor": "link: local path (pnpm link)",
+    "profile": "web",
+    "isolation": "fresh mktemp DSH_HOME per run; the root ~/.dsh is never written; token is read from the server log and never echoed"
+  },
+  "serve": {
+    "command": "DSH_HOME=<same isolated dir> dsh web --no-open --port <port>"
+  },
+  "capture": {
+    "url": "http://127.0.0.1:<port>/?token=<redacted>",
+    "selector_path": [
+      "button.CHBlSW_panelRow (text \"Plugins\")",
+      "[data-plugin-package=\"dsh-contract-suite\"]",
+      "detail page: .yiI2Ha_pageBody (scrolled 62px) ; .yiI2Ha_sectionHead .yiI2Ha_sectionCount"
+    ],
+    "screenshot": "docs/assets/dsh-contract-suite-plugins-card-2026-12-13.png",
+    "screenshot_sha256": "abaf7cc96e18cf4b7af5e5ee76c3b6fce6871de8f3a9e4f9efd9c6a37f983f5c"
+  },
+  "assertions": {
+    "installed_card_present": true,
+    "detail_page_url": "plugin dsh-contract-suite detail",
+    "display_name": "Contract ops suite",
+    "version_badge": "v0.1.8",
+    "components": "2 total · 2 running",
+    "current_version_text": "Current version | 0.1.8",
+    "components_total": 2,
+    "components_running": 2,
+    "png": "1440x900",
+    "png_bytes": 97921,
+    "page_errors": []
+  },
+  "screenshots": [
+    "docs/assets/dsh-contract-suite-plugins-card-2026-12-13.png"
+  ]
+}

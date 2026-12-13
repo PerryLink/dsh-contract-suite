@@ -12,5 +12,36 @@
     "log_sha256": "ed7846f6f0e80882cb09998d448f5b4e683472b2c79faa9aa4f20ef9dcb0e65c",
     "image_sha256": "cd666a1219ee4b8058895749480b5e572eb1fc921b02c2fee0390d20d87a432c",
     "illustrative": true
+  },
+  {
+    "path": "docs/assets/dsh-contract-suite-plugins-card-2026-12-13.png",
+    "kind": "plugins-card",
+    "real": true,
+    "illustrative": false,
+    "alt": "dsh-contract-suite real DSH Web UI screenshot: Plugins -> Installed plugin detail page showing the name Contract ops suite, version v0.1.8 and component status 2 total · 2 running",
+    "caption": "Real DSH Web UI screenshot (not a render): the Plugins -> Installed plugin detail page after installing the suite into an isolated DSH_HOME; header shows name \"Contract ops suite\", version badge v0.1.8 and the package id, and the Components section reports \"2 total · 2 running\" (dsh-legal-intake + dsh-legal-clause).",
+    "captured_at": "2026-12-13T22:56:24+08:00",
+    "command": "dsh plugin --profile web add <repo>; dsh web --no-open --port <port>; playwright click Plugins -> Installed card -> detail page",
+    "selector": "button.CHBlSW_panelRow[hasText=\"Plugins\"] -> [data-plugin-package=\"dsh-contract-suite\"] -> detail page .yiI2Ha_pageBody",
+    "dsh_version": "0.3.0-rc.1",
+    "dsh_build": "0.3.0-rc.1-bb6cdc3-dirty",
+    "browser": "Chromium (Playwright 1.61.1), headless, --no-sandbox, 1440x900 @1x",
+    "viewport": "1440x900",
+    "display_name": "Contract ops suite",
+    "version_displayed": "v0.1.8",
+    "components": "2 total · 2 running",
+    "assertions": {
+      "installed_card_present": true,
+      "detail_page_opened": true,
+      "name_matches_card": true,
+      "version_badge": "v0.1.8",
+      "components": "2 total · 2 running",
+      "components_all_running": true,
+      "png_1440x900": true,
+      "png_bytes_le_400k": true,
+      "page_errors": []
+    },
+    "image_sha256": "abaf7cc96e18cf4b7af5e5ee76c3b6fce6871de8f3a9e4f9efd9c6a37f983f5c",
+    "image_bytes": 97921
   }
 ]

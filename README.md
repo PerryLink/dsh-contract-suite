@@ -131,7 +131,7 @@ dsh plugin --profile <profile> add dsh-contract-suite
 | `dsh-legal-intake` | `0.2.2` |
 | `dsh-legal-clause` | `0.2.3` |
 
-套件当前版本：`0.1.7`（与 `package.json` 一致）。
+套件当前版本：`0.1.8`（与 `package.json` 一致）。
 
 ## 示例
 
@@ -154,6 +154,12 @@ node samples/quickstart/run.mjs
 *示意动图（Illustrative mockup）：由本仓库真实命令输出渲染的示意帧，不是真实截图。*
 
 截图记录（命令、时间、输出 SHA-256）见 `screenshots.json`。
+
+**真实 DSH Web UI 截图**（2026-12-13 在隔离的 `DSH_HOME` 中用 `dsh plugin --profile web add` 安装本包后由 `dsh web` 捕获：Plugins → Installed 插件详情页，显示名称、版本与组件状态 `2 total · 2 running`）：
+
+![dsh-contract-suite 的真实 DSH Web UI 截图：Plugins → Installed 插件详情页，显示名称 Contract ops suite、版本 v0.1.8 与组件状态 2 total · 2 running](https://raw.githubusercontent.com/PerryLink/dsh-contract-suite/main/docs/assets/dsh-contract-suite-plugins-card-2026-12-13.png)
+
+*本图是真实 DSH Web UI 截图，不是渲染图；上方旧图仍标注为 Illustrative mockup 示意渲染。*
 
 ## 配置
 

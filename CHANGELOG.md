@@ -2,6 +2,12 @@
 
 ## [Unreleased]
 
+## [0.1.8] - 2026-12-13
+
+### Changed
+
+- Images: add a **real DSH Web UI screenshot** of the installed plugin — the Plugins → Installed detail page captured from an isolated `DSH_HOME` (`dsh plugin --profile web add`, then `dsh web`), showing the name, version and component status `2 total · 2 running`. All five READMEs link `docs/assets/dsh-contract-suite-plugins-card-2026-12-13.png`; the existing quickstart images keep their illustrative-mockup labels. `capture.json` and `screenshots.json` record the real capture (command, selectors, assertions, SHA-256). No code/API change.
+
 ## [0.1.7] - 2026-12-13
 
 ### Fixed
