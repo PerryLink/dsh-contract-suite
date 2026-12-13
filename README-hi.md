@@ -131,7 +131,7 @@ dsh plugin --profile <profile> add dsh-contract-suite
 | `dsh-legal-intake` | `0.2.2` |
 | `dsh-legal-clause` | `0.2.3` |
 
-सूट का वर्तमान संस्करण: `0.1.5` (`package.json` से मेल खाता है)।
+सूट का वर्तमान संस्करण: `0.1.6` (`package.json` से मेल खाता है)।
 
 ## उदाहरण
 
@@ -151,7 +151,7 @@ node samples/quickstart/run.mjs
 
 ![dsh-contract-suite quickstart का असली टर्मिनल आउटपुट](https://raw.githubusercontent.com/PerryLink/dsh-contract-suite/main/docs/assets/dsh-contract-suite-demo.gif)
 
-*इस रिपॉज़िटरी में दर्ज असली रन का एनिमेटेड रीप्ले।*
+*इलस्ट्रेटिव मॉकअप: इस रिपॉज़िटरी में असली कमांड आउटपुट से रेंडर किए गए एनिमेटेड फ़्रेम (स्क्रीनशॉट नहीं)।*
 
 स्क्रीनशॉट मेटाडेटा (कमांड, समय, आउटपुट SHA-256) `screenshots.json` में है।
 

@@ -7,7 +7,7 @@
 
 # dsh-contract-suite
 
-Current version `0.1.5`.
+Current version `0.1.6`.
 
 **Install both contract-legal packages in one command — then verify every member version resolves.**
 
@@ -133,7 +133,7 @@ The suite only installs these members; it has no tool surface of its own. Versio
 | `dsh-legal-intake` | `0.2.2` |
 | `dsh-legal-clause` | `0.2.3` |
 
-Current suite version: `0.1.5` (matches `package.json`).
+Current suite version: `0.1.6` (matches `package.json`).
 
 ## Example
 
@@ -147,13 +147,13 @@ Then run the bundled sample from the package directory (offline, no dependency i
 node samples/quickstart/run.mjs
 ```
 
-The real output is in step 3 of "Three-step setup". The screenshot is the real terminal output of the same command captured on 2026-11-02 (suite version was `0.1.0-alpha.8` then; member versions are the same as now):
+The real output is in step 3 of "Three-step setup". The screenshot is the illustrative terminal-output render of the same command captured on 2026-11-02 (suite version was `0.1.0-alpha.8` then; member versions are the same as now):
 
-![dsh-contract-suite quickstart real terminal output](https://raw.githubusercontent.com/PerryLink/dsh-contract-suite/main/docs/assets/quickstart.png)
+![dsh-contract-suite quickstart illustrative terminal-output render](https://raw.githubusercontent.com/PerryLink/dsh-contract-suite/main/docs/assets/quickstart.png)
 
-![dsh-contract-suite quickstart real terminal output](https://raw.githubusercontent.com/PerryLink/dsh-contract-suite/main/docs/assets/dsh-contract-suite-demo.gif)
+![dsh-contract-suite quickstart illustrative terminal-output render](https://raw.githubusercontent.com/PerryLink/dsh-contract-suite/main/docs/assets/dsh-contract-suite-demo.gif)
 
-*Animated replay of a real run recorded in this repository.*
+*Illustrative mockup: animated frames rendered from the real command output in this repository (not a screenshot).*
 
 Screenshot metadata (command, time, output SHA-256) is in `screenshots.json`.
 

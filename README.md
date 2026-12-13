@@ -131,7 +131,7 @@ dsh plugin --profile <profile> add dsh-contract-suite
 | `dsh-legal-intake` | `0.2.2` |
 | `dsh-legal-clause` | `0.2.3` |
 
-套件当前版本：`0.1.5`（与 `package.json` 一致）。
+套件当前版本：`0.1.6`（与 `package.json` 一致）。
 
 ## 示例
 
@@ -145,13 +145,13 @@ dsh plugin --profile <profile> add dsh-contract-suite
 node samples/quickstart/run.mjs
 ```
 
-真实输出见上方「三步上手」第 3 步。截图是 2026-11-02 捕获的同一条命令的真实终端输出（当时 suite 版本为 `0.1.0-alpha.8`，成员版本与现在一致）：
+真实输出见上方「三步上手」第 3 步。截图是 2026-11-02 捕获的同一条命令的终端输出示意渲染（当时 suite 版本为 `0.1.0-alpha.8`，成员版本与现在一致）：
 
 ![dsh-contract-suite quickstart 真实运行输出](https://raw.githubusercontent.com/PerryLink/dsh-contract-suite/main/docs/assets/quickstart.png)
 
 ![dsh-contract-suite quickstart 真实运行输出](https://raw.githubusercontent.com/PerryLink/dsh-contract-suite/main/docs/assets/dsh-contract-suite-demo.gif)
 
-*本仓库一次真实运行的动图回放。*
+*示意动图（Illustrative mockup）：由本仓库真实命令输出渲染的示意帧，不是真实截图。*
 
 截图记录（命令、时间、输出 SHA-256）见 `screenshots.json`。
 

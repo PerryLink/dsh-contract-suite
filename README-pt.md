@@ -131,7 +131,7 @@ A suíte só instala estes membros e não tem superfície de ferramentas própri
 | `dsh-legal-intake` | `0.2.2` |
 | `dsh-legal-clause` | `0.2.3` |
 
-Versão atual da suíte: `0.1.5` (igual a `package.json`).
+Versão atual da suíte: `0.1.6` (igual a `package.json`).
 
 ## Exemplo
 
@@ -151,7 +151,7 @@ A saída real está no passo 3 de «Instalação em três passos». A captura é
 
 ![Saída real de terminal do quickstart do dsh-contract-suite](https://raw.githubusercontent.com/PerryLink/dsh-contract-suite/main/docs/assets/dsh-contract-suite-demo.gif)
 
-*Repetição animada de uma execução real registrada neste repositório.*
+*Mockup ilustrativo: quadros animados renderizados a partir da saída real do comando neste repositório (não é uma captura de tela).*
 
 Os metadados da captura (comando, hora, SHA-256 da saída) estão em `screenshots.json`.
 
