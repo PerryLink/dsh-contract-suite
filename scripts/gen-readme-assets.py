@@ -41,7 +41,6 @@ from PIL import Image, ImageDraw, ImageFilter, ImageFont
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 OUT = os.path.join(ROOT, "docs", "assets")
 NAME = "dsh-contract-suite"
-SUITE_VERSION = "0.1.0"
 
 FONT_FILES = {
     "cjk": r"C:\Windows\Fonts\msyh.ttc",
@@ -210,9 +209,6 @@ def load_suite() -> dict:
 
     if pkg.get("name") != NAME:
         raise SystemExit("FATAL: package.json name changed")
-    if pkg.get("version") != SUITE_VERSION:
-        raise SystemExit(f"FATAL: package version is {pkg.get('version')}, "
-                         f"script expects {SUITE_VERSION}")
     if pkg.get("dsh", {}).get("bundle", {}).get("patch") != "./cordis.patch.yml":
         raise SystemExit("FATAL: dsh.bundle.patch changed")
 
