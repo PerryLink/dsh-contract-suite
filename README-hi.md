@@ -131,7 +131,7 @@ dsh plugin --profile <profile> add dsh-contract-suite
 | `dsh-legal-intake` | `0.2.2` |
 | `dsh-legal-clause` | `0.2.3` |
 
-सूट का वर्तमान संस्करण: `0.1.9` (`package.json` से मेल खाता है)।
+सूट का वर्तमान संस्करण: `0.1.10` (`package.json` से मेल खाता है)।
 
 ## उदाहरण
 

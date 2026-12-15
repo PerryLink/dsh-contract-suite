@@ -7,7 +7,7 @@
 
 # dsh-contract-suite
 
-Current version `0.1.9`.
+Current version `0.1.10`.
 
 **Install both contract-legal packages in one command — then verify every member version resolves.**
 
@@ -133,7 +133,7 @@ The suite only installs these members; it has no tool surface of its own. Versio
 | `dsh-legal-intake` | `0.2.2` |
 | `dsh-legal-clause` | `0.2.3` |
 
-Current suite version: `0.1.9` (matches `package.json`).
+Current suite version: `0.1.10` (matches `package.json`).
 
 ## Example
 
