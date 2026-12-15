@@ -131,7 +131,7 @@ La suite solo instala estos miembros y no tiene superficie de herramientas propi
 | `dsh-legal-intake` | `0.2.2` |
 | `dsh-legal-clause` | `0.2.3` |
 
-Versión actual de la suite: `0.1.10` (coincide con `package.json`).
+Versión actual de la suite: `0.1.11` (coincide con `package.json`).
 
 ## Ejemplo
 
