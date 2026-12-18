@@ -11,7 +11,7 @@
 
 DeepSeek Harness के लिए सिर्फ़ इंस्टॉल करने वाली सूट: यह `dsh-legal-intake` (कॉन्ट्रैक्ट इनटेक) और `dsh-legal-clause` (क्लॉज़/playbook समीक्षा) को एक ही सटीक संस्करण-सेट पर पिन करके साथ इंस्टॉल करती है। सूट की अपनी कोई टूल सतह नहीं है — यह कॉन्ट्रैक्ट नहीं पढ़ती, नेटवर्क कॉल नहीं करती और मॉडल नहीं बुलाती।
 
-अंतिम सत्यापन: DeepSeek Harness `dsh-v0.3.0-rc.1` (2026-12-12).
+अंतिम सत्यापन: DeepSeek Harness `dsh-v0.3.0-rc.4` (2026-12-18).
 
 [इंस्टॉल](#तीन-चरणों-में-शुरुआत) · [कॉन्फ़िगरेशन](#कॉन्फ़िगरेशन) · [FAQ](#faq) · [简体中文](README.md) · [English](README-en.md) · [Español](README-es.md) · [Português](README-pt.md) · [हिन्दी](README-hi.md)
 
@@ -131,7 +131,7 @@ dsh plugin --profile <profile> add dsh-contract-suite
 | `dsh-legal-intake` | `0.2.2` |
 | `dsh-legal-clause` | `0.2.3` |
 
-सूट का वर्तमान संस्करण: `0.1.11` (`package.json` से मेल खाता है)।
+सूट का वर्तमान संस्करण: `0.1.12` (`package.json` से मेल खाता है)।
 
 ## उदाहरण
 
