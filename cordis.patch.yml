@@ -1,5 +1,5 @@
 - insert:
-    - id: dsh-legal-intake
+    - id: perrylink-legal-intake
       name: dsh-legal-intake
-    - id: dsh-legal-clause
+    - id: perrylink-legal-clause
       name: dsh-legal-clause
