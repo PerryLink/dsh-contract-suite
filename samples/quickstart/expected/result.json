@@ -1,6 +1,6 @@
 {
   "suite": "dsh-contract-suite",
-  "version": "0.1.13",
+  "version": "0.1.14",
   "sample": "samples/quickstart/input/profile.json",
   "network": false,
   "profile": {
