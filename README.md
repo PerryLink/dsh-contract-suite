@@ -9,7 +9,7 @@
 ![dsh-contract-suite 在 DeepSeek Harness Web UI 中的真实插件详情页截图](docs/assets/dsh-contract-suite-plugins-card-2026-12-13.png)
 
 <!-- automd:compat -->
-DSH `>=0.3.0-rc.4 <0.4.0-0` · Node `>=24.9.0 <25` · Apache-2.0
+DSH `>=0.3.0-rc.4 <0.5.0-0` · Node `>=24.9.0 <25` · Apache-2.0
 <!-- /automd:compat -->
 
 <!-- automd:npm-downloads -->
@@ -88,7 +88,7 @@ node samples/quickstart/run.mjs
 
 ## 兼容性
 
-- **DeepSeek Harness**：`>=0.3.0-rc.4 <0.4.0-0`
+- **DeepSeek Harness**：`>=0.3.0-rc.4 <0.5.0-0`
 - **Node.js**：`>=24.9.0 <25`（纯 ESM，无构建步骤）
 - **成员依赖**：`dsh-legal-intake@0.2.2`、`dsh-legal-clause@0.2.3`
 
