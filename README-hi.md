@@ -32,6 +32,8 @@ dsh plugin --profile <profile> add dsh-contract-suite
 
 ```sh
 dsh --profile <profile> --dump-config | grep dsh-contract-suite
+# Windows PowerShell
+dsh --profile <profile> --dump-config | Select-String dsh-contract-suite
 node samples/quickstart/run.mjs
 ```
 

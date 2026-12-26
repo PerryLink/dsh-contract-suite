@@ -31,9 +31,15 @@ dsh plugin --profile <profile> add dsh-contract-suite
 2. Verify profile registration and run the offline self-check:
 
 ```sh
+# macOS / Linux
 dsh --profile <profile> --dump-config | grep dsh-contract-suite
+# Windows PowerShell
+dsh --profile <profile> --dump-config | Select-String dsh-contract-suite
+
 node samples/quickstart/run.mjs
 ```
+
+> **Bundle lifecycle note**: This package is an install-only bundle and **registers zero tools of its own** (contract intake and clause review tools come from the 2 member plugins). Uninstalling the suite removes only the bundle row — **both member plugins remain installed** until removed individually.
 
 3. Verify in chat:
 

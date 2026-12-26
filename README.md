@@ -31,9 +31,15 @@ dsh plugin --profile <profile> add dsh-contract-suite
 2. 验证套件挂载并运行离线成员解析自检：
 
 ```sh
+# macOS / Linux
 dsh --profile <profile> --dump-config | grep dsh-contract-suite
+# Windows PowerShell
+dsh --profile <profile> --dump-config | Select-String dsh-contract-suite
+
 node samples/quickstart/run.mjs
 ```
+
+> **套件机制提示**：本包为纯安装型 bundle，**自身不注册任何工具**（合同录入与条款审查工具由 2 个成员插件提供）；卸载套件仅移除套件行，**2 个成员插件仍会保留**，需按需单独卸载。
 
 3. 在对话中发送验证提示词：
 
