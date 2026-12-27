@@ -9,7 +9,7 @@
 ![dsh-contract-suite installed plugin card in DeepSeek Harness Web UI](docs/assets/dsh-contract-suite-plugins-card-2026-12-13.png)
 
 <!-- automd:compat -->
-DSH `>=0.4.0-rc.1 <0.5.0-0` · Node `>=24.9.0 <25` · Apache-2.0
+DSH `>=0.4.0-rc.1 <0.5.0-0` · Node `>=24.9.0 <25 || >=26.13.1` · Apache-2.0
 <!-- /automd:compat -->
 
 <!-- automd:npm-downloads -->
@@ -91,7 +91,7 @@ Install the contract operations suite (intake and clause review), verify both me
 ## संगतता
 
 - **DeepSeek Harness**: `>=0.4.0-rc.1 <0.5.0-0`
-- **Node.js**: `>=24.9.0 <25` (शुद्ध ESM, कोई बिल्ड चरण नहीं)
+- **Node.js**: `>=24.9.0 <25 || >=26.13.1` (शुद्ध ESM, कोई बिल्ड चरण नहीं)
 - **पिन की गई निर्भरताएँ**: `dsh-legal-intake@0.2.2`, `dsh-legal-clause@0.2.3`
 
 ## विस्तार और उन्नत उपयोग
