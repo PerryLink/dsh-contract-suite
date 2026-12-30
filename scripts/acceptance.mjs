@@ -19,11 +19,11 @@ const manifest = readManifest(root)
 const expectedRef = 'samples/quickstart/expected/result.json'
 const evidence = sha256(readFileSync(path.join(root, expectedRef)))
 
-execFileSync(node, ['samples/quickstart/run.mjs', '--check'], { cwd: root, stdio: 'pipe' })
+execFileSync(node, ['samples/quickstart/run.mjs', '--check'], { cwd: root, stdio: 'pipe', windowsHide: true })
 
 let testOutput = ''
 try {
-  testOutput = execFileSync(node, ['--test', 'test/suite.test.mjs'], { cwd: root, encoding: 'utf8' })
+  testOutput = execFileSync(node, ['--test', 'test/suite.test.mjs'], { cwd: root, encoding: 'utf8', windowsHide: true })
 } catch (error) {
   testOutput = `${error.stdout || ''}${error.stderr || ''}`
 }
