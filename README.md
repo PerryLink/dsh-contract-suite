@@ -23,7 +23,7 @@ DSH `>=0.4.0-rc.1 <0.5.0-0`（兼容 `0.4.1-alpha.1` PTC 默认模式） · Node
 
 ## 简介
 
-- **它是什么**：`dsh-contract-suite`（当前版本 `0.1.17`）是一个 **install-only 套件（bundle）**，通过 `package.json#dependencies` 精确锁定合同需求收件插件（`dsh-legal-intake` `0.2.2`）与条款/playbook 审查插件（`dsh-legal-clause` `0.2.3`），并由 `cordis.patch.yml` 一次性将两行成员写入目标 DeepSeek Harness profile。套件本身不注册工具、不读合同、不联网、不调用模型。
+- **它是什么**：`dsh-contract-suite`（当前版本 `0.1.18`）是一个 **install-only 套件（bundle）**，通过 `package.json#dependencies` 精确锁定合同需求收件插件（`dsh-legal-intake` `0.2.2`）与条款/playbook 审查插件（`dsh-legal-clause` `0.2.3`），并由 `cordis.patch.yml` 一次性将两行成员写入目标 DeepSeek Harness profile。套件本身不注册工具、不读合同、不联网、不调用模型。
 - **适合**：需要一条命令统一装齐合同录入与条款审查两件套、保持成员版本共锁并支持离线自检的法务与合规团队。
 - **不适合**：只需要单个插件且希望独立升级版本，或期望套件本身直接注册审合同工具、OCR 或外部 CLM 接口的场景。
 
