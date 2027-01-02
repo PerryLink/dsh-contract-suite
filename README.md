@@ -2,7 +2,7 @@
 
 [![License](https://img.shields.io/badge/license-Apache%202.0-blue.svg)](LICENSE) [![DSH plugin](https://img.shields.io/badge/dsh--plugin-✅-green)](https://github.com/topics/dsh-plugin)
 
-简体中文 | [English](README-en.md)
+[简体中文](README.md) · [繁體中文](README-zh-TW.md) · [English](README-en.md) · [日本語](README-ja.md) · [한국어](README-ko.md) · [हिन्दी](README-hi.md) · [Español](README-es.md) · [Português](README-pt.md) · [Français](README-fr.md) · [Deutsch](README-de.md) · [Русский](README-ru.md)
 
 **面向 DeepSeek Harness 的纯安装型合同法务两件套：一条命令同时装齐 `dsh-legal-intake` 与 `dsh-legal-clause` 并锁定精确成员版本，附带离线成员解析自检。**
 
@@ -23,7 +23,9 @@ DSH `>=0.4.0-rc.1 <0.5.0-0`（兼容 `0.4.1-alpha.1` PTC 默认模式） · Node
 
 ## 简介
 
-`dsh-contract-suite` 是一个 **install-only 套件（bundle）**：套件本身不注册工具、不读合同、不联网、不调用模型，专门负责将合同需求收件插件（`dsh-legal-intake` `0.2.2`）与条款/playbook 审查插件（`dsh-legal-clause` `0.2.3`）一次性装配进同一个 DeepSeek Harness profile，并在离线自检中双向核对成员行与版本锁定（2/2 resolved）。
+- **它是什么**：`dsh-contract-suite`（当前版本 `0.1.17`）是一个 **install-only 套件（bundle）**，通过 `package.json#dependencies` 精确锁定合同需求收件插件（`dsh-legal-intake` `0.2.2`）与条款/playbook 审查插件（`dsh-legal-clause` `0.2.3`），并由 `cordis.patch.yml` 一次性将两行成员写入目标 DeepSeek Harness profile。套件本身不注册工具、不读合同、不联网、不调用模型。
+- **适合**：需要一条命令统一装齐合同录入与条款审查两件套、保持成员版本共锁并支持离线自检的法务与合规团队。
+- **不适合**：只需要单个插件且希望独立升级版本，或期望套件本身直接注册审合同工具、OCR 或外部 CLM 接口的场景。
 
 ## 快速上手
 
@@ -45,6 +47,7 @@ node samples/quickstart/run.mjs
 ```
 
 > **套件机制提示**：本包为纯安装型 bundle，**自身不注册任何工具**（合同录入与条款审查工具由 2 个成员插件提供）；卸载套件仅移除套件行，**2 个成员插件仍会保留**，需按需单独卸载。
+> **离线自检示例（输入 / 输出）**：示例输入为本地合成 `samples/quickstart/input/profile.json`、本包 `package.json` 与 `cordis.patch.yml`；输出为与金标 `samples/quickstart/expected/result.json` 一致的 2/2 成员解析结果（支持 `--json` 与 `--check`）。
 
 3. 在对话中发送验证提示词：
 
@@ -99,7 +102,11 @@ node samples/quickstart/run.mjs
 
 ## 安全边界、权限与已知限制
 
-- **零写入与零联网**：套件安装与离线自检不写业务文件、不读取客户合同、不发起网络请求、不调用大模型。
+- **权限声明（零工具面与纯离线自检）**：
+  - 读：仅在离线自检时读取 `samples/quickstart/input/profile.json`（合成 profile dump）与本包 `cordis.patch.yml`、`package.json`；不读取任何客户合同或业务文件。
+  - 写：无（套件本身不写入业务文件或修改磁盘数据）。
+  - 联网：无（纯离线自检，不发起外部网络请求，也不调用大模型）。
+  - 外部系统：无（不接入外部 API、CLM 或电子签系统；各成员插件按各自边界独立运行）。
 - **能力边界**：套件仅负责装配与版本共锁，本身不审合同，也不提供 OCR、外部 CLM 或电子签对接；若只需其中一件，直接单独安装对应成员包更轻量。
 
 ## 兼容性
